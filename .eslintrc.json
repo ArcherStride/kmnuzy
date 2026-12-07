@@ -1,0 +1,4 @@
+{
+  "extends": "@tstv/eslint-config",
+  "ignorePatterns": ["docs", "playwright.config.ts", "vitest.config.ts"]
+}
